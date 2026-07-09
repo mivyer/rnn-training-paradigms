@@ -1,0 +1,688 @@
+══════════════════════════════════════════════════════════════════════
+THESIS STATISTICAL ANALYSIS — 10 Seeds
+Data: /Users/ivy/Downloads/eas-for-neuro-main 2/results/pub
+══════════════════════════════════════════════════════════════════════
+
+══════════════════════════════════════════════════════════════════════
+SECTION 1: SAMPLE SIZES
+══════════════════════════════════════════════════════════════════════
+  Condition                       BPTT    ES    GA  GA+Oja
+  ----------------------------------------------------
+  nback1_N32                        10    10    10      10
+  nback1_N64                        10    10    10      10
+  nback1_N128                       10    10    10      10
+  nback2_N32                        10    10    10      10
+  nback2_N64                        10    10    10      10
+  nback2_N128                       10    10    10      10
+  nback3_N32                        10    10    10      10
+  nback3_N64                        10    10    10      10
+  nback3_N128                       10    10    10      10
+  nback4_N32                        10    10    10      10
+  nback4_N64                        10    10    10      10
+  nback4_N128                       10    10    10      10
+  robot_N32                         10    10    10      10
+  robot_N64                         10    10    10      10
+  robot_N128                        10    10    10      10
+
+══════════════════════════════════════════════════════════════════════
+SECTION 2: DESCRIPTIVE STATISTICS
+══════════════════════════════════════════════════════════════════════
+
+── Accuracy
+  Condition                    Method        Mean     Std  Median       IQR
+  --------------------------------------------------------------------
+  nback1_N32                   BPTT         1.000   0.000   1.000     0.000
+  nback1_N32                   ES           1.000   0.001   1.000     0.000
+  nback1_N32                   GA           0.998   0.000   0.998     0.000
+  nback1_N32                   GA+Oja       0.954   0.078   0.992     0.011
+  nback1_N64                   BPTT         1.000   0.000   1.000     0.000
+  nback1_N64                   ES           1.000   0.000   1.000     0.000
+  nback1_N64                   GA           0.999   0.000   0.999     0.000
+  nback1_N64                   GA+Oja       0.883   0.100   0.824     0.194
+  nback1_N128                  BPTT         1.000   0.000   1.000     0.000
+  nback1_N128                  ES           0.998   0.003   0.999     0.002
+  nback1_N128                  GA           1.000   0.000   1.000     0.000
+  nback1_N128                  GA+Oja       0.990   0.002   0.990     0.002
+  nback2_N32                   BPTT         1.000   0.000   1.000     0.000
+  nback2_N32                   ES           0.979   0.065   0.999     0.000
+  nback2_N32                   GA           0.993   0.005   0.995     0.004
+  nback2_N32                   GA+Oja       0.870   0.045   0.858     0.063
+  nback2_N64                   BPTT         1.000   0.000   1.000     0.000
+  nback2_N64                   ES           1.000   0.001   1.000     0.000
+  nback2_N64                   GA           0.997   0.001   0.998     0.001
+  nback2_N64                   GA+Oja       0.760   0.115   0.718     0.040
+  nback2_N128                  BPTT         1.000   0.000   1.000     0.000
+  nback2_N128                  ES           0.999   0.000   0.999     0.000
+  nback2_N128                  GA           1.000   0.000   1.000     0.000
+  nback2_N128                  GA+Oja       0.976   0.004   0.977     0.006
+  nback3_N32                   BPTT         1.000   0.000   1.000     0.000
+  nback3_N32                   ES           0.994   0.005   0.996     0.005
+  nback3_N32                   GA           0.948   0.038   0.958     0.037
+  nback3_N32                   GA+Oja       0.755   0.035   0.765     0.043
+  nback3_N64                   BPTT         1.000   0.000   1.000     0.000
+  nback3_N64                   ES           0.999   0.000   1.000     0.000
+  nback3_N64                   GA           0.994   0.002   0.994     0.002
+  nback3_N64                   GA+Oja       0.752   0.086   0.710     0.151
+  nback3_N128                  BPTT         1.000   0.000   1.000     0.000
+  nback3_N128                  ES           0.998   0.001   0.998     0.001
+  nback3_N128                  GA           1.000   0.000   1.000     0.000
+  nback3_N128                  GA+Oja       0.950   0.008   0.951     0.009
+  nback4_N32                   BPTT         0.998   0.005   1.000     0.001
+  nback4_N32                   ES           0.586   0.216   0.535     0.193
+  nback4_N32                   GA           0.828   0.088   0.837     0.131
+  nback4_N32                   GA+Oja       0.597   0.021   0.596     0.019
+  nback4_N64                   BPTT         1.000   0.000   1.000     0.000
+  nback4_N64                   ES           0.998   0.001   0.998     0.001
+  nback4_N64                   GA           0.974   0.011   0.977     0.012
+  nback4_N64                   GA+Oja       0.659   0.128   0.672     0.218
+  nback4_N128                  BPTT         1.000   0.000   1.000     0.000
+  nback4_N128                  ES           0.982   0.044   0.996     0.000
+  nback4_N128                  GA           0.999   0.000   0.999     0.000
+  nback4_N128                  GA+Oja       0.920   0.009   0.920     0.012
+  robot_N32                    BPTT         0.886   0.007   0.886     0.008
+  robot_N32                    ES           0.718   0.021   0.712     0.019
+  robot_N32                    GA           0.854   0.004   0.855     0.004
+  robot_N32                    GA+Oja       0.804   0.007   0.806     0.009
+  robot_N64                    BPTT         0.908   0.006   0.910     0.008
+  robot_N64                    ES           0.833   0.004   0.833     0.006
+  robot_N64                    GA           0.864   0.004   0.865     0.006
+  robot_N64                    GA+Oja       0.745   0.065   0.767     0.125
+  robot_N128                   BPTT         0.908   0.010   0.907     0.010
+  robot_N128                   ES           0.823   0.010   0.823     0.013
+  robot_N128                   GA           0.881   0.003   0.882     0.003
+  robot_N128                   GA+Oja       0.839   0.004   0.839     0.004
+
+── Eff. Rank W_rec
+  Condition                    Method        Mean     Std  Median       IQR
+  --------------------------------------------------------------------
+  nback1_N32                   BPTT         8.400   0.516   8.000     1.000
+  nback1_N32                   ES          16.200   0.422  16.000     0.000
+  nback1_N32                   GA          16.200   0.422  16.000     0.000
+  nback1_N32                   GA+Oja      16.200   0.632  16.000     0.750
+  nback1_N64                   BPTT        23.900   0.316  24.000     0.000
+  nback1_N64                   ES          32.600   0.516  33.000     1.000
+  nback1_N64                   GA          32.900   0.568  33.000     0.000
+  nback1_N64                   GA+Oja      32.400   0.516  32.000     1.000
+  nback1_N128                  BPTT        60.000   0.000  60.000     0.000
+  nback1_N128                  ES          65.200   0.422  65.000     0.000
+  nback1_N128                  GA          65.500   0.527  65.500     1.000
+  nback1_N128                  GA+Oja      65.500   0.527  65.500     1.000
+  nback2_N32                   BPTT         9.100   0.316   9.000     0.000
+  nback2_N32                   ES          16.200   0.632  16.000     0.750
+  nback2_N32                   GA          15.900   0.568  16.000     0.000
+  nback2_N32                   GA+Oja      16.300   0.483  16.000     0.750
+  nback2_N64                   BPTT        24.600   0.699  24.500     1.000
+  nback2_N64                   ES          32.200   0.422  32.000     0.000
+  nback2_N64                   GA          32.700   0.483  33.000     0.750
+  nback2_N64                   GA+Oja      32.700   0.483  33.000     0.750
+  nback2_N128                  BPTT        60.900   0.316  61.000     0.000
+  nback2_N128                  ES          65.300   0.483  65.000     0.750
+  nback2_N128                  GA          65.400   0.516  65.000     1.000
+  nback2_N128                  GA+Oja      65.100   0.316  65.000     0.000
+  nback3_N32                   BPTT         9.300   0.483   9.000     0.750
+  nback3_N32                   ES          16.300   0.483  16.000     0.750
+  nback3_N32                   GA          16.100   0.316  16.000     0.000
+  nback3_N32                   GA+Oja      16.300   0.483  16.000     0.750
+  nback3_N64                   BPTT        24.700   0.675  25.000     1.000
+  nback3_N64                   ES          32.700   0.483  33.000     0.750
+  nback3_N64                   GA          32.700   0.483  33.000     0.750
+  nback3_N64                   GA+Oja      32.600   0.516  33.000     1.000
+  nback3_N128                  BPTT        61.500   0.527  61.500     1.000
+  nback3_N128                  ES          65.000   0.000  65.000     0.000
+  nback3_N128                  GA          65.500   0.527  65.500     1.000
+  nback3_N128                  GA+Oja      65.400   0.516  65.000     1.000
+  nback4_N32                   BPTT        10.200   0.789  10.000     1.000
+  nback4_N32                   ES          16.400   0.516  16.000     1.000
+  nback4_N32                   GA          16.200   0.422  16.000     0.000
+  nback4_N32                   GA+Oja      16.600   0.516  17.000     1.000
+  nback4_N64                   BPTT        25.000   0.471  25.000     0.000
+  nback4_N64                   ES          32.500   0.527  32.500     1.000
+  nback4_N64                   GA          32.500   0.527  32.500     1.000
+  nback4_N64                   GA+Oja      32.900   0.316  33.000     0.000
+  nback4_N128                  BPTT        62.000   0.000  62.000     0.000
+  nback4_N128                  ES          65.100   0.316  65.000     0.000
+  nback4_N128                  GA          65.500   0.527  65.500     1.000
+  nback4_N128                  GA+Oja      65.300   0.483  65.000     0.750
+  robot_N32                    BPTT        15.200   0.422  15.000     0.000
+  robot_N32                    ES          16.800   0.422  17.000     0.000
+  robot_N32                    GA          16.400   0.516  16.000     1.000
+  robot_N32                    GA+Oja      16.500   0.527  16.500     1.000
+  robot_N64                    BPTT        31.800   0.422  32.000     0.000
+  robot_N64                    ES          32.800   0.422  33.000     0.000
+  robot_N64                    GA          32.700   0.483  33.000     0.750
+  robot_N64                    GA+Oja      32.500   0.527  32.500     1.000
+  robot_N128                   BPTT        65.200   0.422  65.000     0.000
+  robot_N128                   ES          65.400   0.516  65.000     1.000
+  robot_N128                   GA          65.600   0.516  66.000     1.000
+  robot_N128                   GA+Oja      65.400   0.516  65.000     1.000
+
+── Frac ΔW_out
+  Condition                    Method        Mean     Std  Median       IQR
+  --------------------------------------------------------------------
+  nback1_N32                   BPTT         0.274   0.003   0.275     0.004
+  nback1_N32                   ES           0.233   0.015   0.237     0.019
+  nback1_N32                   GA           0.215   0.008   0.215     0.013
+  nback1_N32                   GA+Oja       0.211   0.008   0.212     0.012
+  nback1_N64                   BPTT         0.239   0.002   0.238     0.002
+  nback1_N64                   ES           0.206   0.008   0.203     0.009
+  nback1_N64                   GA           0.178   0.007   0.179     0.010
+  nback1_N64                   GA+Oja       0.171   0.007   0.172     0.012
+  nback1_N128                  BPTT         0.210   0.003   0.210     0.003
+  nback1_N128                  ES           0.149   0.006   0.151     0.009
+  nback1_N128                  GA           0.139   0.004   0.139     0.004
+  nback1_N128                  GA+Oja       0.139   0.004   0.139     0.004
+  nback2_N32                   BPTT         0.303   0.004   0.304     0.004
+  nback2_N32                   ES           0.233   0.008   0.232     0.011
+  nback2_N32                   GA           0.224   0.011   0.225     0.007
+  nback2_N32                   GA+Oja       0.204   0.014   0.205     0.019
+  nback2_N64                   BPTT         0.262   0.002   0.262     0.003
+  nback2_N64                   ES           0.197   0.006   0.199     0.008
+  nback2_N64                   GA           0.183   0.004   0.181     0.007
+  nback2_N64                   GA+Oja       0.177   0.008   0.176     0.013
+  nback2_N128                  BPTT         0.214   0.002   0.214     0.003
+  nback2_N128                  ES           0.147   0.003   0.147     0.004
+  nback2_N128                  GA           0.143   0.004   0.142     0.005
+  nback2_N128                  GA+Oja       0.140   0.003   0.140     0.005
+  nback3_N32                   BPTT         0.342   0.006   0.342     0.011
+  nback3_N32                   ES           0.236   0.012   0.236     0.011
+  nback3_N32                   GA           0.225   0.009   0.222     0.011
+  nback3_N32                   GA+Oja       0.207   0.012   0.206     0.008
+  nback3_N64                   BPTT         0.291   0.005   0.290     0.007
+  nback3_N64                   ES           0.191   0.009   0.188     0.012
+  nback3_N64                   GA           0.177   0.006   0.176     0.010
+  nback3_N64                   GA+Oja       0.177   0.008   0.176     0.011
+  nback3_N128                  BPTT         0.236   0.004   0.234     0.007
+  nback3_N128                  ES           0.144   0.003   0.144     0.003
+  nback3_N128                  GA           0.143   0.003   0.143     0.003
+  nback3_N128                  GA+Oja       0.140   0.003   0.140     0.003
+  nback4_N32                   BPTT         0.379   0.008   0.380     0.009
+  nback4_N32                   ES           0.227   0.011   0.229     0.013
+  nback4_N32                   GA           0.233   0.014   0.235     0.015
+  nback4_N32                   GA+Oja       0.208   0.010   0.205     0.007
+  nback4_N64                   BPTT         0.327   0.005   0.327     0.004
+  nback4_N64                   ES           0.192   0.008   0.190     0.005
+  nback4_N64                   GA           0.182   0.008   0.184     0.010
+  nback4_N64                   GA+Oja       0.181   0.008   0.181     0.007
+  nback4_N128                  BPTT         0.258   0.003   0.258     0.004
+  nback4_N128                  ES           0.145   0.004   0.144     0.005
+  nback4_N128                  GA           0.143   0.002   0.142     0.003
+  nback4_N128                  GA+Oja       0.141   0.005   0.141     0.005
+  robot_N32                    BPTT         0.192   0.009   0.192     0.017
+  robot_N32                    ES           0.203   0.026   0.203     0.035
+  robot_N32                    GA           0.144   0.013   0.146     0.019
+  robot_N32                    GA+Oja       0.144   0.018   0.141     0.016
+  robot_N64                    BPTT         0.139   0.008   0.139     0.013
+  robot_N64                    ES           0.148   0.012   0.148     0.017
+  robot_N64                    GA           0.122   0.010   0.124     0.016
+  robot_N64                    GA+Oja       0.119   0.021   0.125     0.030
+  robot_N128                   BPTT         0.139   0.013   0.138     0.012
+  robot_N128                   ES           0.101   0.006   0.100     0.007
+  robot_N128                   GA           0.099   0.003   0.098     0.005
+  robot_N128                   GA+Oja       0.110   0.005   0.109     0.007
+
+── Frac ΔW_rec
+  Condition                    Method        Mean     Std  Median       IQR
+  --------------------------------------------------------------------
+  nback1_N32                   BPTT         0.505   0.004   0.504     0.006
+  nback1_N32                   ES           0.490   0.020   0.482     0.020
+  nback1_N32                   GA           0.545   0.018   0.550     0.025
+  nback1_N32                   GA+Oja       0.555   0.017   0.551     0.030
+  nback1_N64                   BPTT         0.566   0.002   0.566     0.002
+  nback1_N64                   ES           0.564   0.013   0.569     0.021
+  nback1_N64                   GA           0.640   0.008   0.639     0.009
+  nback1_N64                   GA+Oja       0.651   0.008   0.651     0.007
+  nback1_N128                  BPTT         0.605   0.004   0.604     0.006
+  nback1_N128                  ES           0.687   0.009   0.685     0.015
+  nback1_N128                  GA           0.722   0.003   0.722     0.003
+  nback1_N128                  GA+Oja       0.720   0.003   0.720     0.003
+  nback2_N32                   BPTT         0.505   0.004   0.504     0.005
+  nback2_N32                   ES           0.494   0.013   0.493     0.013
+  nback2_N32                   GA           0.517   0.018   0.521     0.025
+  nback2_N32                   GA+Oja       0.573   0.022   0.573     0.033
+  nback2_N64                   BPTT         0.570   0.004   0.570     0.004
+  nback2_N64                   ES           0.585   0.015   0.580     0.012
+  nback2_N64                   GA           0.627   0.007   0.625     0.011
+  nback2_N64                   GA+Oja       0.639   0.007   0.638     0.009
+  nback2_N128                  BPTT         0.627   0.003   0.626     0.003
+  nback2_N128                  ES           0.688   0.005   0.688     0.007
+  nback2_N128                  GA           0.716   0.003   0.716     0.004
+  nback2_N128                  GA+Oja       0.720   0.003   0.721     0.005
+  nback3_N32                   BPTT         0.492   0.006   0.493     0.005
+  nback3_N32                   ES           0.508   0.012   0.507     0.023
+  nback3_N32                   GA           0.519   0.015   0.518     0.016
+  nback3_N32                   GA+Oja       0.574   0.015   0.581     0.017
+  nback3_N64                   BPTT         0.558   0.004   0.557     0.005
+  nback3_N64                   ES           0.588   0.008   0.588     0.011
+  nback3_N64                   GA           0.631   0.008   0.631     0.011
+  nback3_N64                   GA+Oja       0.632   0.019   0.634     0.013
+  nback3_N128                  BPTT         0.621   0.004   0.621     0.004
+  nback3_N128                  ES           0.693   0.003   0.693     0.004
+  nback3_N128                  GA           0.715   0.004   0.713     0.004
+  nback3_N128                  GA+Oja       0.717   0.006   0.717     0.005
+  nback4_N32                   BPTT         0.478   0.012   0.480     0.012
+  nback4_N32                   ES           0.535   0.016   0.535     0.028
+  nback4_N32                   GA           0.525   0.014   0.520     0.012
+  nback4_N32                   GA+Oja       0.584   0.014   0.581     0.012
+  nback4_N64                   BPTT         0.539   0.006   0.540     0.007
+  nback4_N64                   ES           0.594   0.010   0.593     0.015
+  nback4_N64                   GA           0.620   0.010   0.617     0.014
+  nback4_N64                   GA+Oja       0.636   0.013   0.639     0.011
+  nback4_N128                  BPTT         0.609   0.004   0.608     0.007
+  nback4_N128                  ES           0.692   0.004   0.691     0.005
+  nback4_N128                  GA           0.712   0.004   0.711     0.004
+  nback4_N128                  GA+Oja       0.717   0.004   0.718     0.005
+  robot_N32                    BPTT         0.633   0.018   0.627     0.024
+  robot_N32                    ES           0.592   0.029   0.585     0.038
+  robot_N32                    GA           0.670   0.012   0.673     0.007
+  robot_N32                    GA+Oja       0.688   0.023   0.693     0.030
+  robot_N64                    BPTT         0.700   0.011   0.697     0.014
+  robot_N64                    ES           0.698   0.018   0.694     0.023
+  robot_N64                    GA           0.737   0.011   0.739     0.011
+  robot_N64                    GA+Oja       0.740   0.019   0.740     0.031
+  robot_N128                   BPTT         0.708   0.017   0.706     0.009
+  robot_N128                   ES           0.787   0.006   0.786     0.005
+  robot_N128                   GA           0.794   0.004   0.793     0.005
+  robot_N128                   GA+Oja       0.784   0.006   0.783     0.010
+
+══════════════════════════════════════════════════════════════════════
+SECTION 3: EFFECTIVE RANK — BPTT vs EVOLUTIONARY METHODS
+══════════════════════════════════════════════════════════════════════
+  (all neuron sizes, n-back 1–4; Mann-Whitney U, two-sided)
+
+── N=32 neurons
+  nback1  BPTT=8.4 EA=16.2  KW H=26.63 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+  nback2  BPTT=9.1 EA=16.1  KW H=26.74 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+  nback3  BPTT=9.3 EA=16.2  KW H=28.01 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+  nback4  BPTT=10.2 EA=16.4  KW H=26.43 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+
+── N=64 neurons
+  nback1  BPTT=23.9 EA=32.6  KW H=26.66 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+  nback2  BPTT=24.6 EA=32.5  KW H=27.73 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+  nback3  BPTT=24.7 EA=32.7  KW H=25.74 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+  nback4  BPTT=25.0 EA=32.6  KW H=27.42 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+
+── N=128 neurons
+  nback1  BPTT=60.0 EA=65.4  KW H=26.46 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+  nback2  BPTT=60.9 EA=65.3  KW H=27.89 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+  nback3  BPTT=61.5 EA=65.3  KW H=28.86 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+  nback4  BPTT=62.0 EA=65.3  KW H=28.07 p<0.001 *  pooled U=0 p<0.001 * r=1.00
+         vs ES U=0 p<0.001* r=1.00
+         vs GA U=0 p<0.001* r=1.00
+         vs GA+Oja U=0 p<0.001* r=1.00
+
+══════════════════════════════════════════════════════════════════════
+SECTION 4: W_out FRACTION TREND WITH N-BACK DIFFICULTY
+══════════════════════════════════════════════════════════════════════
+  (all neuron sizes; Spearman ρ using all individual seed values)
+
+── frac_out trend — N=32 neurons
+  BPTT        ρ=+0.969  p<0.001 *  (n=40)
+  ES          ρ=-0.147  p=0.365    (n=40)
+  GA          ρ=+0.492  p=0.001 *  (n=40)
+  GA+Oja      ρ=-0.099  p=0.544    (n=40)
+
+── frac_out trend — N=64 neurons
+  BPTT        ρ=+0.969  p<0.001 *  (n=40)
+  ES          ρ=-0.558  p<0.001 *  (n=40)
+  GA          ρ=+0.107  p=0.513    (n=40)
+  GA+Oja      ρ=+0.403  p=0.010 *  (n=40)
+
+── frac_out trend — N=128 neurons
+  BPTT        ρ=+0.941  p<0.001 *  (n=40)
+  ES          ρ=-0.360  p=0.022 *  (n=40)
+  GA          ρ=+0.358  p=0.023 *  (n=40)
+  GA+Oja      ρ=+0.161  p=0.322    (n=40)
+
+── W_rec fraction trend (all neuron sizes)
+  N=32:
+    BPTT        ρ=-0.854  p<0.001 *
+    ES          ρ=+0.701  p<0.001 *
+    GA          ρ=-0.322  p=0.043 *
+    GA+Oja      ρ=+0.469  p=0.002 *
+  N=64:
+    BPTT        ρ=-0.792  p<0.001 *
+    ES          ρ=+0.674  p<0.001 *
+    GA          ρ=-0.562  p<0.001 *
+    GA+Oja      ρ=-0.455  p=0.003 *
+  N=128:
+    BPTT        ρ=+0.064  p=0.695  
+    ES          ρ=+0.308  p=0.053  
+    GA          ρ=-0.672  p<0.001 *
+    GA+Oja      ρ=-0.323  p=0.042 *
+
+══════════════════════════════════════════════════════════════════════
+SECTION 5: CROSS-TASK COMPARISON — N-BACK vs ROBOT ARM
+══════════════════════════════════════════════════════════════════════
+  (all neuron sizes; frac_rec nback pooled 1-4 vs robot)
+
+── N=32 neurons
+  Method     Task      frac_in  frac_rec  frac_out
+  ----------------------------------------------
+  BPTT       nback       0.180     0.495     0.325
+  BPTT       robot       0.175     0.633     0.192
+    → BPTT frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+  ES         nback       0.261     0.507     0.232
+  ES         robot       0.205     0.592     0.203
+    → ES frac_rec nback vs robot: U=5 p<0.001 * r_rb=0.975
+  GA         nback       0.249     0.527     0.224
+  GA         robot       0.186     0.670     0.144
+    → GA frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+  GA+Oja     nback       0.221     0.572     0.207
+  GA+Oja     robot       0.168     0.688     0.144
+    → GA+Oja frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+
+── N=64 neurons
+  Method     Task      frac_in  frac_rec  frac_out
+  ----------------------------------------------
+  BPTT       nback       0.162     0.558     0.280
+  BPTT       robot       0.161     0.700     0.139
+    → BPTT frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+  ES         nback       0.221     0.583     0.197
+  ES         robot       0.155     0.698     0.148
+    → ES frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+  GA         nback       0.191     0.629     0.180
+  GA         robot       0.141     0.737     0.122
+    → GA frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+  GA+Oja     nback       0.184     0.639     0.176
+  GA+Oja     robot       0.141     0.740     0.119
+    → GA+Oja frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+
+── N=128 neurons
+  Method     Task      frac_in  frac_rec  frac_out
+  ----------------------------------------------
+  BPTT       nback       0.155     0.616     0.230
+  BPTT       robot       0.153     0.708     0.139
+    → BPTT frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+  ES         nback       0.164     0.690     0.146
+  ES         robot       0.112     0.787     0.101
+    → ES frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+  GA         nback       0.142     0.716     0.142
+  GA         robot       0.108     0.794     0.099
+    → GA frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+  GA+Oja     nback       0.141     0.719     0.140
+  GA+Oja     robot       0.106     0.784     0.110
+    → GA+Oja frac_rec nback vs robot: U=0 p<0.001 * r_rb=1.000
+
+══════════════════════════════════════════════════════════════════════
+SECTION 5b: MAGNITUDE OF frac_rec SHIFT (robot − n-back)
+══════════════════════════════════════════════════════════════════════
+  Per-seed delta = frac_rec_robot − mean(frac_rec_nback 1–4)
+  Seeds are paired by index (same 10 seeds across all conditions)
+  Mann-Whitney: BPTT delta vs each EA method's delta
+
+── N=32 neurons
+  BPTT        delta=+0.138 ± 0.017  (robot 0.633 − nback 0.495)
+  ES          delta=+0.085 ± 0.023  (robot 0.592 − nback 0.507)
+  GA          delta=+0.144 ± 0.012  (robot 0.670 − nback 0.527)
+  GA+Oja      delta=+0.116 ± 0.028  (robot 0.688 − nback 0.572)
+
+  BPTT vs ES       shift: U=97 p<0.001 * r_rb=-0.940
+  BPTT vs GA       shift: U=38 p=0.385   r_rb=0.240
+  BPTT vs GA+Oja   shift: U=72 p=0.104   r_rb=-0.440
+
+── N=64 neurons
+  BPTT        delta=+0.142 ± 0.012  (robot 0.700 − nback 0.558)
+  ES          delta=+0.115 ± 0.020  (robot 0.698 − nback 0.583)
+  GA          delta=+0.108 ± 0.012  (robot 0.737 − nback 0.629)
+  GA+Oja      delta=+0.101 ± 0.019  (robot 0.740 − nback 0.639)
+
+  BPTT vs ES       shift: U=88 p=0.005 * r_rb=-0.760
+  BPTT vs GA       shift: U=99 p<0.001 * r_rb=-0.980
+  BPTT vs GA+Oja   shift: U=99 p<0.001 * r_rb=-0.980
+
+── N=128 neurons
+  BPTT        delta=+0.092 ± 0.016  (robot 0.708 − nback 0.616)
+  ES          delta=+0.097 ± 0.005  (robot 0.787 − nback 0.690)
+  GA          delta=+0.078 ± 0.005  (robot 0.794 − nback 0.716)
+  GA+Oja      delta=+0.065 ± 0.007  (robot 0.784 − nback 0.719)
+
+  BPTT vs ES       shift: U=34 p=0.241   r_rb=0.320
+  BPTT vs GA       shift: U=90 p=0.003 * r_rb=-0.800
+  BPTT vs GA+Oja   shift: U=91 p=0.002 * r_rb=-0.820
+
+══════════════════════════════════════════════════════════════════════
+SECTION 6: SCALING ANALYSIS (N-back 4, neurons 32→128)
+══════════════════════════════════════════════════════════════════════
+   Neurons        BPTT         ES         GA     GA+Oja
+  ----------------------------------------------------
+        32  0.998±0.005  0.586±0.216  0.828±0.088  0.597±0.021
+        64  1.000±0.000  0.998±0.001  0.974±0.011  0.659±0.128
+       128  1.000±0.000  0.982±0.044  0.999±0.000  0.920±0.009
+
+── Kruskal-Wallis on accuracy (all methods, each network size)
+  N=32: H=29.18  p<0.001 *
+  N=64: H=37.16  p<0.001 *
+  N=128: H=35.82  p<0.001 *
+
+── Spearman: accuracy vs network size per method (n-back 4)
+  BPTT        ρ=+0.408  p=0.025 *
+  ES          ρ=+0.453  p=0.012 *
+  GA          ρ=+0.943  p<0.001 *
+  GA+Oja      ρ=+0.736  p<0.001 *
+
+══════════════════════════════════════════════════════════════════════
+SECTION 7: GA vs GA+OJA
+══════════════════════════════════════════════════════════════════════
+  (n-back 1–4 pooled; Mann-Whitney U; all neuron sizes)
+
+── N=32 neurons (pooled n-back 1–4)
+  Accuracy        GA=0.942  GA+Oja=0.794  U=1305  p<0.001 *  r_rb=-0.631
+  Eff. Rank       GA=16.100  GA+Oja=16.350  U=612  p=0.024 *  r_rb=0.235
+  Frac W_out      GA=0.224  GA+Oja=0.207  U=1358  p<0.001 *  r_rb=-0.698
+
+── N=64 neurons (pooled n-back 1–4)
+  Accuracy        GA=0.991  GA+Oja=0.763  U=1489  p<0.001 *  r_rb=-0.861
+  Eff. Rank       GA=32.700  GA+Oja=32.650  U=833  p=0.706    r_rb=-0.041
+  Frac W_out      GA=0.180  GA+Oja=0.176  U=1010  p=0.044 *  r_rb=-0.262
+
+── N=128 neurons (pooled n-back 1–4)
+  Accuracy        GA=1.000  GA+Oja=0.959  U=1600  p<0.001 *  r_rb=-1.000
+  Eff. Rank       GA=65.475  GA+Oja=65.325  U=920  p=0.175    r_rb=-0.150
+  Frac W_out      GA=0.142  GA+Oja=0.140  U=1007  p=0.047 *  r_rb=-0.259
+
+══════════════════════════════════════════════════════════════════════
+SECTION 8: BOOTSTRAP 95% CONFIDENCE INTERVALS
+══════════════════════════════════════════════════════════════════════
+  (Key metrics, 32 neurons, n-back 2; 2000 bootstrap resamples)
+
+── Accuracy
+  nback1 BPTT        1.000  [1.000, 1.000]
+  nback2 BPTT        1.000  [1.000, 1.000]
+  nback4 BPTT        0.998  [0.995, 1.000]
+  nback1 ES          1.000  [0.999, 1.000]
+  nback2 ES          0.979  [0.938, 1.000]
+  nback4 ES          0.586  [0.471, 0.718]
+  nback1 GA          0.998  [0.998, 0.999]
+  nback2 GA          0.993  [0.989, 0.995]
+  nback4 GA          0.828  [0.776, 0.880]
+  nback1 GA+Oja      0.954  [0.901, 0.993]
+  nback2 GA+Oja      0.870  [0.844, 0.897]
+  nback4 GA+Oja      0.597  [0.586, 0.610]
+
+── Eff. Rank
+  nback1 BPTT        8.400  [8.100, 8.700]
+  nback2 BPTT        9.100  [9.000, 9.300]
+  nback4 BPTT        10.200  [9.700, 10.600]
+  nback1 ES          16.200  [16.000, 16.500]
+  nback2 ES          16.200  [15.800, 16.600]
+  nback4 ES          16.400  [16.100, 16.700]
+  nback1 GA          16.200  [16.000, 16.500]
+  nback2 GA          15.900  [15.600, 16.200]
+  nback4 GA          16.200  [16.000, 16.500]
+  nback1 GA+Oja      16.200  [15.800, 16.600]
+  nback2 GA+Oja      16.300  [16.000, 16.600]
+  nback4 GA+Oja      16.600  [16.300, 16.900]
+
+── Frac W_out
+  nback1 BPTT        0.274  [0.273, 0.276]
+  nback2 BPTT        0.303  [0.301, 0.305]
+  nback4 BPTT        0.379  [0.374, 0.384]
+  nback1 ES          0.233  [0.224, 0.242]
+  nback2 ES          0.233  [0.228, 0.238]
+  nback4 ES          0.227  [0.220, 0.233]
+  nback1 GA          0.215  [0.211, 0.221]
+  nback2 GA          0.224  [0.217, 0.230]
+  nback4 GA          0.233  [0.224, 0.241]
+  nback1 GA+Oja      0.211  [0.206, 0.215]
+  nback2 GA+Oja      0.204  [0.195, 0.212]
+  nback4 GA+Oja      0.208  [0.203, 0.214]
+
+══════════════════════════════════════════════════════════════════════
+SECTION 9: MULTIPLE COMPARISON CORRECTION (Holm-Šidák)
+══════════════════════════════════════════════════════════════════════
+  78 tests corrected
+
+  Test                                          p_raw    p_adj  sig
+  ----------------------------------------------------------------
+  frac_out_trend_N32_bptt                      0.0000   0.0000    *
+  frac_out_trend_N64_bptt                      0.0000   0.0000    *
+  frac_out_trend_N128_bptt                     0.0000   0.0000    *
+  ga_vs_oja_N128_accuracy                      0.0000   0.0000    *
+  ga_vs_oja_N64_accuracy                       0.0000   0.0000    *
+  ga_vs_oja_N32_frac_out                       0.0000   0.0000    *
+  ga_vs_oja_N32_accuracy                       0.0000   0.0001    *
+  cross_task_N32_frec_bptt                     0.0000   0.0001    *
+  cross_task_N32_frec_ga                       0.0000   0.0001    *
+  cross_task_N32_frec_ga_oja                   0.0000   0.0001    *
+  cross_task_N64_frec_bptt                     0.0000   0.0001    *
+  cross_task_N64_frec_es                       0.0000   0.0001    *
+  cross_task_N64_frec_ga                       0.0000   0.0001    *
+  cross_task_N64_frec_ga_oja                   0.0000   0.0001    *
+  cross_task_N128_frec_bptt                    0.0000   0.0001    *
+  cross_task_N128_frec_es                      0.0000   0.0001    *
+  cross_task_N128_frec_ga                      0.0000   0.0001    *
+  cross_task_N128_frec_ga_oja                  0.0000   0.0001    *
+  cross_task_N32_frec_es                       0.0000   0.0001    *
+  eff_rank N128_nback4_vs_es                   0.0000   0.0014    *
+  eff_rank N128_nback1_vs_es                   0.0000   0.0019    *
+  eff_rank N128_nback2_vs_ga_oja               0.0000   0.0020    *
+  eff_rank N128_nback4_vs_ga_oja               0.0000   0.0023    *
+  eff_rank N128_nback1_vs_ga                   0.0000   0.0026    *
+  eff_rank N128_nback1_vs_ga_oja               0.0000   0.0026    *
+  eff_rank N128_nback3_vs_es                   0.0000   0.0026    *
+  eff_rank N128_nback4_vs_ga                   0.0000   0.0026    *
+  eff_rank N64_nback4_vs_ga_oja                0.0000   0.0026    *
+  eff_rank N32_nback2_vs_ga_oja                0.0001   0.0029    *
+  eff_rank N32_nback3_vs_ga                    0.0001   0.0029    *
+  eff_rank N128_nback2_vs_es                   0.0001   0.0029    *
+  eff_rank N32_nback2_vs_ga                    0.0001   0.0029    *
+  eff_rank N64_nback1_vs_ga                    0.0001   0.0029    *
+  eff_rank N64_nback1_vs_es                    0.0001   0.0029    *
+  eff_rank N64_nback1_vs_ga_oja                0.0001   0.0029    *
+  eff_rank N128_nback2_vs_ga                   0.0001   0.0029    *
+  eff_rank N32_nback2_vs_es                    0.0001   0.0029    *
+  eff_rank N32_nback1_vs_es                    0.0001   0.0034    *
+  eff_rank N32_nback1_vs_ga                    0.0001   0.0034    *
+  eff_rank N64_nback4_vs_es                    0.0001   0.0034    *
+  eff_rank N64_nback4_vs_ga                    0.0001   0.0034    *
+  eff_rank N32_nback3_vs_es                    0.0001   0.0034    *
+  eff_rank N32_nback3_vs_ga_oja                0.0001   0.0034    *
+  eff_rank N64_nback2_vs_es                    0.0001   0.0034    *
+  eff_rank N32_nback4_vs_ga                    0.0001   0.0034    *
+  eff_rank N64_nback2_vs_ga                    0.0001   0.0035    *
+  eff_rank N64_nback2_vs_ga_oja                0.0001   0.0035    *
+  eff_rank N64_nback3_vs_es                    0.0001   0.0035    *
+  eff_rank N64_nback3_vs_ga                    0.0001   0.0035    *
+  eff_rank N128_nback3_vs_ga_oja               0.0001   0.0035    *
+  eff_rank N32_nback1_vs_ga_oja                0.0001   0.0035    *
+  eff_rank N128_nback3_vs_ga                   0.0001   0.0035    *
+  eff_rank N64_nback3_vs_ga_oja                0.0001   0.0035    *
+  eff_rank N32_nback4_vs_es                    0.0001   0.0035    *
+  eff_rank N32_nback4_vs_ga_oja                0.0001   0.0035    *
+  frac_out_trend_N64_es                        0.0002   0.0042    *
+  shift_magnitude_N64_bptt_vs_ga               0.0002   0.0054    *
+  shift_magnitude_N64_bptt_vs_ga_oja           0.0002   0.0054    *
+  shift_magnitude_N32_bptt_vs_es               0.0004   0.0088    *
+  frac_out_trend_N32_ga                        0.0013   0.0240    *
+  shift_magnitude_N128_bptt_vs_ga_oja          0.0022   0.0396    *
+  shift_magnitude_N128_bptt_vs_ga              0.0028   0.0481    *
+  shift_magnitude_N64_bptt_vs_es               0.0046   0.0734     
+  frac_out_trend_N64_ga_oja                    0.0099   0.1492     
+  frac_out_trend_N128_es                       0.0224   0.3134     
+  frac_out_trend_N128_ga                       0.0232   0.3134     
+  ga_vs_oja_N32_eff_rank_rec                   0.0240   0.3134     
+  ga_vs_oja_N64_frac_out                       0.0438   0.4819     
+  ga_vs_oja_N128_frac_out                      0.0469   0.4819     
+  shift_magnitude_N32_bptt_vs_ga_oja           0.1041   0.9370     
+  ga_vs_oja_N128_eff_rank_rec                  0.1754   1.0000     
+  shift_magnitude_N128_bptt_vs_es              0.2413   1.0000     
+  frac_out_trend_N128_ga_oja                   0.3216   1.0000     
+  frac_out_trend_N32_es                        0.3647   1.0000     
+  shift_magnitude_N32_bptt_vs_ga               0.3847   1.0000     
+  frac_out_trend_N64_ga                        0.5129   1.0000     
+  frac_out_trend_N32_ga_oja                    0.5442   1.0000     
+  ga_vs_oja_N64_eff_rank_rec                   0.7060   1.0000     
+
+══════════════════════════════════════════════════════════════════════
+SECTION 10: THESIS CLAIM SUMMARY
+══════════════════════════════════════════════════════════════════════
+
+── Claim 1: BPTT produces lower effective rank than EA methods
+  (r_rb > 0 means BPTT ranks lower = smaller eff. rank)
+                     N=32             N=64            N=128
+  nback1  SUP p=0.0000 r=1.00 SUP p=0.0000 r=1.00 SUP p=0.0000 r=1.00
+  nback2  SUP p=0.0000 r=1.00 SUP p=0.0000 r=1.00 SUP p=0.0000 r=1.00
+  nback3  SUP p=0.0000 r=1.00 SUP p=0.0000 r=1.00 SUP p=0.0000 r=1.00
+  nback4  SUP p=0.0000 r=1.00 SUP p=0.0000 r=1.00 SUP p=0.0000 r=1.00
+
+── Claim 2: BPTT W_out fraction increases with n-back difficulty
+  N=32: BPTT ρ=0.969  p=0.0000  → SUPPORTED
+  N=64: BPTT ρ=0.969  p=0.0000  → SUPPORTED
+  N=128: BPTT ρ=0.941  p=0.0000  → SUPPORTED
+
+── Claim 3: EA methods do NOT show W_out trend
+  N=32:
+    ES         ρ=-0.147  p=0.3647  → no trend
+    GA         ρ=0.492  p=0.0013  → TREND PRESENT
+    GA+Oja     ρ=-0.099  p=0.5442  → no trend
+  N=64:
+    ES         ρ=-0.558  p=0.0002  → TREND PRESENT
+    GA         ρ=0.107  p=0.5129  → no trend
+    GA+Oja     ρ=0.403  p=0.0099  → TREND PRESENT
+  N=128:
+    ES         ρ=-0.360  p=0.0224  → TREND PRESENT
+    GA         ρ=0.358  p=0.0232  → TREND PRESENT
+    GA+Oja     ρ=0.161  p=0.3216  → no trend
+
+── Claim 4: BPTT layer allocation reverses N-back→Robot arm
+  N=32: frac_rec diff p=0.0000  r_rb=1.000  → SUPPORTED
+  N=64: frac_rec diff p=0.0000  r_rb=1.000  → SUPPORTED
+  N=128: frac_rec diff p=0.0000  r_rb=1.000  → SUPPORTED
+
+── Claim 5: EA accuracy vs network size (n-back 4)
+  ES: N32=0.586, N64=0.998, N128=0.982
+  GA: N32=0.828, N64=0.974, N128=0.999
+  GA+Oja: N32=0.597, N64=0.659, N128=0.920

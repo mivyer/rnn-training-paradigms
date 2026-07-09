@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "rnn-training-paradigms: Code for Qu, Li & Zhu (2026)"
+version: "1.0.0"
+date-released: "2026-07-09"
+license: MIT
+url: "https://github.com/mivyer/rnn-training-paradigms"
+doi: ""
+authors:
+  - family-names: Qu
+    given-names: Ivyer Mingwei
+    email: miqj2022@mymail.pomona.edu
+  - family-names: Li
+    given-names: Jiayue Dora
+  - family-names: Zhu
+    given-names: Yuqing
+preferred-citation:
+  type: article
+  title: >
+    The Role of Training Paradigms in Shaping Connectivity and Dynamics:
+    A Comparison of Gradient-Based and Evolutionary Methods in Recurrent
+    Neural Network Models
+  authors:
+    - family-names: Qu
+      given-names: Ivyer Mingwei
+    - family-names: Li
+      given-names: Jiayue Dora
+    - family-names: Zhu
+      given-names: Yuqing
+  journal: Neural Computation
+  year: 2026

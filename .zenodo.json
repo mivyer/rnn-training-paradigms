@@ -1,0 +1,37 @@
+{
+  "title": "rnn-training-paradigms: Companion code for Qu, Li & Zhu, Neural Computation 2026",
+  "description": "Companion repository for 'The Role of Training Paradigms in Shaping Connectivity and Dynamics: A Comparison of Gradient-Based and Evolutionary Methods in Recurrent Neural Network Models' (Neural Computation, 2026). Contains training implementations for four methods — BPTT, ES, GA, and GA+Oja — applied to letter n-back working-memory and two-joint robot arm tasks with rate-coded RNNs, plus all analysis and figure-generation scripts.",
+  "upload_type": "software",
+  "license": "mit-license",
+  "version": "1.0.0",
+  "publication_date": "2026-07-09",
+  "keywords": [
+    "recurrent neural network",
+    "evolutionary strategies",
+    "genetic algorithm",
+    "backpropagation through time",
+    "working memory",
+    "Oja rule",
+    "Hebbian plasticity",
+    "effective rank",
+    "n-back task",
+    "computational neuroscience"
+  ],
+  "creators": [
+    {
+      "name": "Qu, Ivyer Mingwei",
+      "affiliation": "Pomona College",
+      "orcid": ""
+    },
+    {
+      "name": "Li, Jiayue Dora",
+      "affiliation": ""
+    },
+    {
+      "name": "Zhu, Yuqing",
+      "affiliation": ""
+    }
+  ],
+  "access_right": "open",
+  "related_identifiers": []
+}
