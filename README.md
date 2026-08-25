@@ -108,11 +108,6 @@ Spearman correlations, bootstrap CIs, Holm-Šidák corrections) are in
   title   = {The Role of Training Paradigms in Shaping Connectivity and Dynamics:
              A Comparison of Gradient-Based and Evolutionary Methods in
              Recurrent Neural Network Models},
-  journal = {Neural Computation},
   year    = {2026},
 }
 ```
-
-## License
-
-MIT — see `LICENSE`.
