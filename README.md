@@ -25,7 +25,7 @@ src/
     rsnn_policy.py     — Rate-coded RNN policy (NumPy, for ES/GA)
     bptt_rnn.py        — RNN with PyTorch autograd (for BPTT)
   methods/
-    train_es.py        — OpenAI-ES with Adam + Rechenberg 1/5 rule
+    train_es.py        — OpenAI-ES: antithetic sampling, gradient ascent, Rechenberg 1/5 rule
     train_ga.py        — GA with tournament selection + neuron-blend crossover
     train_ga_oja.py    — GA+Oja: GA evolves weights; Oja rule on W_rec at each eval
     train_bptt.py      — BPTT with surrogate-free rate-coded RNN
@@ -33,13 +33,12 @@ scripts/
   run_experiment.py    — Single-experiment entry point
   make_paper_figures.py — Figs 4–12 and Table 1
   stats_analysis.py    — All statistical tests (Mann-Whitney U, Spearman, bootstrap, Holm)
-  reviewer_analyses.py — Fig 5 (eff. rank + random-init baseline) + Fig 11 clustering
+  reviewer_analyses.py — Effective-rank figure with random-init baseline + clustering
   plot_pca_clouds.py   — Fig 11 state-space clouds
   analyze_activity_pca.py — PCA dimensionality of hidden states
   load_results.py      — Utility loader for saved result directories
 figures/               — Pre-generated paper figures (PDFs and PNGs)
 outputs/               — Pre-generated stats JSON, report, and Table 1 CSV
-configs/               — Example configuration files
 docs/
   reproducibility.md   — Figure-by-figure reproduction commands
 results/pub/           — Raw experimental data (150 run directories; not in this repo)

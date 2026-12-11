@@ -34,7 +34,7 @@ from scripts.stats_analysis import effective_rank   # noqa: E402
 
 ANALYSIS_DIR = ROOT / "analysis"
 PUB_DIR      = ROOT / "results" / "pub"
-STATS_JSON   = ROOT / "results" / "stats_10seed.json"
+STATS_JSON   = ROOT / "outputs" / "stats_10seed.json"
 
 SEEDS   = [42, 123, 456, 789, 1011, 1213, 1415, 1617, 1819, 2021]
 NEURONS = [32, 64, 128]

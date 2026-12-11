@@ -3,28 +3,15 @@
 import numpy as np
 from src.models.rsnn_policy import RSNNPolicy
 from src.tasks.letter_nback import LetterNBackTask
-from src.tasks.working_memory import WorkingMemoryTask
 
 
 def make_task(conf):
     if conf.task == "nback":
         return LetterNBackTask(n_back=conf.n_back, seq_length=conf.seq_length)
-    if conf.task == "evidence":
-        from src.tasks.evidence_accumulation import EvidenceAccumulationTask
-        return EvidenceAccumulationTask(
-            evidence_strength=conf.evidence_strength,
-            noise_std=conf.noise_std,
-            trial_length=conf.trial_length,
-            response_length=conf.response_length,
-        )
     if conf.task == "robot":
         from src.tasks.robot_arm import RobotArmTask
         return RobotArmTask(seq_length=conf.seq_length)
-    return WorkingMemoryTask(
-        cue_duration=conf.cue_duration,
-        delay_duration=conf.delay_duration,
-        response_duration=conf.response_duration,
-    )
+    raise ValueError(f"Unknown task: {conf.task!r}")
 
 
 def train_es(conf) -> dict:

@@ -21,7 +21,6 @@ except ImportError:
 
 if TORCH_AVAILABLE:
     from src.tasks.letter_nback import LetterNBackTaskTorch
-    from src.tasks.working_memory import WorkingMemoryTaskTorch
 
 
 def count_parameters(model):
@@ -31,22 +30,10 @@ def count_parameters(model):
 def make_task_torch(conf):
     if conf.task == "nback":
         return LetterNBackTaskTorch(n_back=conf.n_back, seq_length=conf.seq_length)
-    if conf.task == "evidence":
-        from src.tasks.evidence_accumulation import EvidenceAccumulationTaskTorch
-        return EvidenceAccumulationTaskTorch(
-            evidence_strength=conf.evidence_strength,
-            noise_std=conf.noise_std,
-            trial_length=conf.trial_length,
-            response_length=conf.response_length,
-        )
     if conf.task == "robot":
         from src.tasks.robot_arm import RobotArmTaskTorch
         return RobotArmTaskTorch(seq_length=conf.seq_length)
-    return WorkingMemoryTaskTorch(
-        cue_duration=conf.cue_duration,
-        delay_duration=conf.delay_duration,
-        response_duration=conf.response_duration,
-    )
+    raise ValueError(f"Unknown task: {conf.task!r}")
 
 
 def train_bptt(conf, use_lif=False) -> dict | None:

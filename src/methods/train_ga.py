@@ -264,24 +264,11 @@ def train_ga(conf) -> dict:
     task_name = getattr(conf, 'task', 'nback')
     if task_name == 'nback':
         task = LetterNBackTask(n_back=conf.n_back, seq_length=conf.seq_length)
-    elif task_name == 'evidence':
-        from src.tasks.evidence_accumulation import EvidenceAccumulationTask
-        task = EvidenceAccumulationTask(
-            evidence_strength=conf.evidence_strength,
-            noise_std=conf.noise_std,
-            trial_length=conf.trial_length,
-            response_length=conf.response_length,
-        )
     elif task_name == 'robot':
         from src.tasks.robot_arm import RobotArmTask
         task = RobotArmTask(seq_length=conf.seq_length)
     else:
-        from src.tasks.working_memory import WorkingMemoryTask
-        task = WorkingMemoryTask(
-            cue_duration=conf.cue_duration,
-            delay_duration=conf.delay_duration,
-            response_duration=conf.response_duration,
-        )
+        raise ValueError(f"Unknown task: {task_name!r}")
 
     N = conf.n_neurons
     n_params        = N * N + conf.obs_dim * N + conf.action_dim * N
